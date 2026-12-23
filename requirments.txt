@@ -1,6 +1,6 @@
 pandas
 numpy
-matplotlib
+matplotlib>=3.8
 seaborn
 scikit-learn
 streamlit
