@@ -1,0 +1,8 @@
+HHS CARE LOAD FORECAST INTERPRETATION
+Forecast Period: January-June 2026
+Forecast Method: Baseline Model
+Predicted HHS Care: 2484 per month
+Baseline MAE: 204.17
+Linear Regression MAE: 645.87
+Baseline performed better on the historical test set.
+Forecast assumes constant care load.

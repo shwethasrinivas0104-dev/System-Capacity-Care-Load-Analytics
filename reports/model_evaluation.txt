@@ -1,0 +1,5 @@
+HEALTHCARE CARE LOAD - MODEL EVALUATION
+Best performing model: Baseline
+            Model        MAE       RMSE
+         Baseline 204.166667 252.529536
+Linear Regression 645.865764 791.761338

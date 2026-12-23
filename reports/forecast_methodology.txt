@@ -1,0 +1,21 @@
+
+FORECAST METHODOLOGY
+
+Project: Healthcare Care Load Analytics
+
+Forecast Period: Next 6 Months
+
+Selected Method: Baseline Forecast
+
+Method:
+The latest observed HHS Care value is used
+as the prediction for each future month.
+
+Latest Observed Value: 2484
+
+Limitation:
+This method assumes the care load remains
+constant. Actual future values may change.
+
+The forecast should be treated as a
+baseline reference, not a guaranteed outcome.
